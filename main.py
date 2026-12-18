@@ -2,7 +2,7 @@ print("================================")
 print("       ZHASGLOW AI")
 print("================================")
 
-nama = input("Fthiirty ")
+nama = input("Siapa nama kamu?  ")
 
 print("Halo,", nama)
 print("Selamat datang di Zhasglow AI!")
